@@ -1,125 +1,63 @@
-# Contribute Guide
+# 贡献指南
 
-> [!INFO] NOTE
-> Some of these steps are easier if you're in our [Discord](https://github.com/fmhy/FMHY/wiki/FMHY-Discord). It opens every Friday.
+感谢你愿意花时间让这个导航站变得更好。以下是一些基本规则，提交前先花两分钟看一下。
 
-Here you'll find some general guidelines for those who would like to start contributing. There are multiple ways to do this: 
+## 什么可以提交
 
-- [Link Submissions](#submissions)
-- [Reporting an Existing Site](#reporting-a-site)
-- [How to Edit and Preview Changes](#making-changes)
-- [Finding New Sites](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/find-new-sites/)
+- 你觉得好用、且**国内访问没问题**的工具或资源站
+- 现有链接失效后的替换方案
+- 分类建议（比如某个板块内容太多，可以拆出来）
 
-## Submissions
+## 什么不建议提交
 
-> [!INFO] NOTE
-> For bigger changes to the wiki, such as debloating efforts or the restructuring of a page/section, you must first discuss these with us via [Discord](https://github.com/fmhy/FMHY/wiki/FMHY-Discord) before opening a [Pull Request](https://github.com/fmhy/edit/pulls).
+- 纯付费/仅试用工具 — 除非是行业内公认好用的付费 VPN 或网盘加速类
+- 已经有更好替代品的同类站点
+- 挖矿、博彩、虚假引流站
+- 非中文/非英文资源站（除非质量特别高且国内用户有需求）
+- 临时性活动页面，活不过三个月的那种
 
-**Don't submit any of the following:**
+## 提交方式
 
-- **💰️ Paid / Trial Sites** - We don't accept any paid or free trial only entries, with the exception of select paid [VPNs](/privacy#vpn) and [Debrid](/downloading#debrid-leeches).
-- **🕹️ Emulators** - Already listed on [Index Sites](/gaming#emulators).
-- **🌐 Web Browsers** - Good open-source browsers are already listed, so we just accept indexes, privacy-focused, and good mobile ones.
-- **🔻 Leeches** - Unless it's not already listed on existing [Leech Lists](/downloading#debrid-leeches), don't submit these.
-- **🐧 Linux Distros** - Already listed on [Index Sites](/linux-macos#linux-distros).
-- **🌍 Non-english Software** - We don't add non-english software sites (APKs, games, torrents, etc.) unless they have a very good reputation.
-- **🗂️ Coding Libraries** - There's too many of them and there are better places to find them.
-- **🎲 Mining / Betting Sites** - Don't submit anything related to betting, mining, BINs, CCs, etc.
-- **🎮 Multiplayer Hacks** - Don't submit any hacks or exploits that give an unfair advantage in multiplayer games.
-- **🖥️ Custom OSs** - We don't recommend people use these.
+### 方式一：直接发 Issue（推荐）
 
-### Adding a Site
+如果你不熟悉 Git 操作，最简单的方式就是：
 
-For submitting new links, follow these steps:
+1. 打开 [Issues 页面](https://github.com/cunzhangcrypto/fmhycn/issues)
+2. 描述你要补充或修改的内容，附上链接
+3. 说明这个资源好在哪、适合什么场景
 
-- Make sure it's not already in the wiki. The easiest way to do this is to check our [Single Page](https://fmhy.net/single-page.md) / [2](https://api.fmhy.net/single-page) using `ctrl+f`.
-- Don't spam a bunch of un-tested links at once. Try to only send things you genuinely feel might be worth adding.
-- Reach out via the feedback system, [GitHub](https://github.com/fmhy/edit), or join our [Discord](https://github.com/fmhy/FMHY/wiki/FMHY-Discord). Note that we have to check sites ourselves, so using a issue, rather than pull request is easier.
-- You can optionally include socials, tools, or any other additional info alongside the entry.
+### 方式二：Pull Request
 
-### Reporting a Site
+如果你会 Git：
 
-> [!INFO] NOTE
-> If it's urgent, you're allowed to request an invite via our feedback system.
+1. Fork 本仓库
+2. 在 `docs/` 目录下找到对应的分类文件（如 `ai.md`、`video.md` 等）
+3. 按现有格式添加或修改内容
+4. 提交 PR，写明改了什么、为什么改
 
-For changes to existing entries, follow these steps:
+## 格式规范
 
-- Reach out via the feedback system, [GitHub](https://github.com/fmhy/edit), or join our [Discord](https://github.com/fmhy/FMHY/wiki/FMHY-Discord).
-- Feel free to leave contact info when using the feedback system, if needed. Only trusted staff can view this.
-- If you'd like to report a site removal or star change, you must include details as to why your changes should be accepted.
+链接的写法很简单，参考现有文件即可：
 
-### Link Testing
+```markdown
+- [站点名称](https://example.com) — 一句话说明这个站是干嘛的
+```
 
-All additions have to first go through our testing process on [Discord](https://github.com/fmhy/FMHY/wiki/FMHY-Discord).
+- 同一行内如果有多个链接，**只有加粗的那个才是星标推荐**
+- 尽量按「好用程度」排序，公认好用的放前面
+- 描述控制在 20 个字以内，不要写小作文
 
-You can help us test new sites to figure out their use-case, safety, and whether they'd be a good fit for the wiki.
+## 本地预览
 
-Keep in mind certain sites (such as piracy sites) require more testing/vetting before they can be added.
+如果你想在提交前看看效果：
 
-### Formatting Rules
+```bash
+pnpm install
+pnpm docs:dev
+```
 
-The wiki will always have some variation either due to exceptions being made, the layout/structure, or the flexible nature of markdown itself.
+然后打开 `http://localhost:5173` 即可。
 
-For these reasons, there are too many conditions and nuances to satisfy to make an easy-to-follow guide. However, you can generally get an idea by looking at how existing links are structured.
+## 最后
 
-Note that we do try to order sections from best to worst, and if multiple links are on the same line, only the **bold** ones are considered stars.
-
-If you're unsure, ask in the wiki channels on [Discord](https://github.com/fmhy/FMHY/wiki/FMHY-Discord) and wait for a staff member to reply.
-
-## Making Changes
-
-Instructions on various ways to edit the wiki and preview changes. 
-
-### GitHub Editor
-
-You can use the built-in web editor in two ways:
-
-1. Find the file you want to edit, look for the edit icon (of a pencil) and click on it, then make your changes.
-
-    ![Edit Button](https://files.catbox.moe/7w3hnm.png)
-
-2. When you're done, click "Commit Changes..." then "Propose changes". Optionally add a commit description.
-
-3. You should now see a comparison page showing all your edits. Click "Create pull request", fill in the box describing your changes, then hit submit.
-
-**OR**
-
-1. Fork the repository by clicking the "Fork" button in the top right.
-
-2. Navigate to your fork's homepage and press the `.` (period) key on your keyboard. This will open the repository in a VSCode-like environment on `github.dev`.
-
-3. Make your changes, then commit via the source control tab.
-    
-    ![Source Control](https://files.catbox.moe/pa571v.png)
-
-4. Back on your fork's homepage, click "Contribute" then "Open pull request".
-
-5. You should now see a comparison page showing all your edits. Click "Create pull request", fill in the box describing your changes, then hit submit.
-
-### Dev Environment
-
-If you're going to work on the site itself, or simply want to preview the site and any changes, you can do so by setting up a development environment.
-
-#### GitHub Codespaces
-
-This creates an environment in the browser [(with 60h/month free quota)](https://docs.github.com/en/billing/concepts/product-billing/github-codespaces#free-and-billed-use-by-personal-accounts). To use Codespaces, follow these steps:
-
-1. Fork the repository by clicking the "Fork" button in the top right.
-
-2. Navigate to your fork's homepage and click on the green "Code" button above your repository, open "Codespaces" tab and click "Create codespace".
-
-3. You may have to wait ~5-10 minutes for the codespace to load.
-
-    ![Codespace Status](https://files.catbox.moe/5bp38f.png)
-
-4. Once it has loaded, run `pnpm i && pnpm docs:dev` to start the preview. Then when it appears, click "Open in Browser" in the bottom right.
-
-5. Make your changes and commit.
-
-6. To shut it down, click the "Code" button again and look for the `...` dropdown next to your codespace, then click "Stop codespace".
-
-#### Local Instance
-
-Making changes on a local repository may require a basic understanding of Git. You can find learning resources [here](/educational#developer-learning).
-
-More info on manual setup can be found [here](/other/selfhosting).
+这个站是我一个人维护的，精力有限，回复不一定及时。但只要是有价值的提交，我都会看。感谢支持。
