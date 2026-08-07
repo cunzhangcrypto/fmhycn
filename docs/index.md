@@ -7,8 +7,8 @@ hero:
   name: FMHY & 村长AI工具站
   tagline: FMHY对中文用户不友好，于是就有了这个网站
   announcement:
-    title: 七月更新 🌈
-    link: /posts/july-2026
+    title: 八月更新 🌈
+    link: /posts/aug-2026
   image:
     src: test.png
     alt: FMHY 图标
