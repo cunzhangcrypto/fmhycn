@@ -85,6 +85,7 @@ To easily see which sites are trusted, and which are unsafe, try the **[FMHY Saf
 * Gen Digital / Norton - Owned by Avast
 * Avira - Owned by Gen Digital
 * Nekogram - Got caught [logging peoples phone numbers](https://thebadinteger.github.io/nekogram-phone-exfiltration/) / [2](https://x.com/sotanews/status/2039652946233688273) via a hidden backdoor to one of their own bots. 
+* Nightcord - 之前的版本被发现[记录用户的 Discord token](https://i.ibb.co/gbG0SYhM/image.png)
 * C清理工具 - Owned by Avast, it's best to use the built-in Windows tool or [BleachBit](https://www.bleachbit.org/)
 * Private Internet Access / ExpressVPN / ZenMate / CyberGhost - Owned by [adware distributor Kape](https://redd.it/q3lepv)
 * BlueKik / Bluecord (chat mods) - History of [spam](https://redd.it/12h2v6n) / [spying](https://i.imgur.com/cK9dqQ5.png), [2](https://i.ibb.co/TBzGzFYN/05Bb5eD.png)

@@ -553,7 +553,6 @@
 * ⭐ **[IronFox](https://ironfoxoss.org/)** - Mull Browser Fork / 扩展 / Privacy-Focused / [Discord](https://discord.gg/zbdzfRVyVh) / [GitLab](https://gitlab.com/ironfox-oss/IronFox)
 * ⭐ **[Firefox](https://www.firefox.com/browsers/mobile/android/)** - Customizable Browser / 扩展 / [Focus](https://www.firefox.com/browsers/mobile/focus/) / [Nightly](https://www.firefox.com/channel/android/#nightly)
 * [Iceraven Browser](https://github.com/fork-maintainers/iceraven-browser) - Firefox-Based / 扩展
-* [Cromite](https://github.com/uazo/cromite) - Chromium-Based / 扩展 (Settings > Dev Options) / Built-in Adblock / [Filter](https://github.com/xarantolus/filtrite) / [Adblock Scripts](https://userscripts.010.one/)
 * [Fennec](https://f-droid.org/en/packages/org.mozilla.fennec_fdroid/) - Firefox-Based / 扩展 / [GitLab](https://gitlab.com/relan/fennecbuild)
 * [FF更新器](https://github.com/Tobi823/ffupdater) - Multi-Browser 更新器
 * [Eruda](https://github.com/liriliri/eruda) - 手机 Browser Console / [Userscript](https://greasyfork.org/en/scripts/400760-console-for-mobile-browsers-eruda) / [Guide](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/eruda.md)

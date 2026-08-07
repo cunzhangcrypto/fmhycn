@@ -30,6 +30,7 @@
 * [WSGF](https://www.wsgf.org/) - 宽屏游戏数据库
 * [NVTrueHDR](https://github.com/salvator-del/NVTrueHDR) - PC 游戏自动 HDR 转换
 * [Special K](https://special-k.info/) - 游戏图形修复/优化 / [Discord](https://discord.gg/special_k) / [GitHub](https://github.com/SpecialKO/SpecialK)
+* ⭐ **[OptiScaler](https://github.com/optiscaler/OptiScaler)** / [管理器](https://github.com/Agustinm28/Optiscaler-Client) - 游戏放大 / Windows
 * [dgVoodoo2](https://www.dege.freeweb.hu/dgVoodoo2/) - Glide/DDraw 到 DirectX 封装器
 * [WineVDM](https://github.com/otya128/winevdm) - 16位 Windows 应用/游戏兼容层
 * [GithubUnlocker](https://github.com/Aspdam/GithubUnlocker) - 解锁基于时间的在线游戏

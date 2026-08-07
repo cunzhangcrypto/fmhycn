@@ -15,6 +15,7 @@
 * ⭐ **[⁠Mitch](https://mitch-bm.github.io/)**, [Hurtom](https://hurtom.com/) 或 [Deemix](https://codeberg.org/RemixDev/deemix) - 音质流媒体 / 下载 / Deezer
 * ⭐ **[⁠Radiant](https://radiant.qtit.xyz/)** - 音乐流媒体聚合器
 * ⭐ **[SOUNDCLOUD](https://soundcloud.com/)** - 流媒体 / [增强](https://soundcloud-tools.app/) / [广告拦截](https://github.com/hyblocker/soundcloud-hyblocker)
+* ⭐ **[Octave](https://octavestreaming.com/)** - 浏览器音乐 / 无损
 * ⭐ **[⁠Flowmodoro](https://www.flowmodoro.com/)** - 流媒体 / 起奏曲功能
 * ♫ **[⁠Music Player 合集](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/storage#wiki_music_player_index_by_platform)** - 音乐播放器索引
 * ♫ **[⁠50hz Music Player](https://www.50hzmusicplayer.com/)** - 流媒体 / 批量音乐发现 / 起奏曲功能

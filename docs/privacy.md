@@ -378,7 +378,7 @@
 * [⁠Nilch](https://nilch.org/) - AI 免费 / Metasearch
 * [Mojeek](https://www.mojeek.com/) - Independent / [Subreddit](https://www.reddit.com/r/mojeek/)
 * [YaCy](https://yacy.net/) - Decentralized / P2P Independent / [GitHub](https://github.com/yacy/yacy_search_server)
-* [Startpage](https://www.startpage.com/) - Google Based / [Subreddit](https://www.reddit.com/r/Startpage搜索/)
+* ⭐ **[Startpage](https://www.startpage.com/)** - Google Based / [Subreddit](https://www.reddit.com/r/Startpage搜索/)
 * [Degoog](https://github.com/degoog-org/degoog) - Metasearch / [Docs](https://degoog-org.github.io/degoog/) / [GitHub](https://github.com/fccview/degoog)
 
 ***

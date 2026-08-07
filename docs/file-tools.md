@@ -328,6 +328,7 @@
 * ⭐ **[Pixeldrain](https://pixeldrain.com/)** - 10GB / 上次下载后 60 天（最低 10%）/ [镜像](https://docs.pixeldrain.com/questions_and_answers/#alternative-domain-names) / [测速](https://pixeldrain.com/speedtest) / [绕过](https://pixeldrain-bypass.gamedrive.org/)
 * ⭐ **[VikingFile](https://vikingfile.com/)** - 无限制 / 上次下载后 15 天 / [Discord](https://discord.gg/EPEFC6KkpF) / [警告](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/buzzheavier-warning.md)
 * ⭐ **[⁠ZeroFS](https://zerofs.link/)** - 无限制 / 上次下载后 15 天 / [CLI](https://github.com/kirmola/zerofs-cli) / [Discord](https://discord.gg/PJWsgUt7XM)
+* ⭐ **[0807](https://0807.st/)** - 文件托管 / 需注册
 * ⭐ **[Catbox](https://catbox.moe/)** - 200MB / 永久 / [代理](https://fatbox.moe/)
 * ⭐ **[Pillowcase](https://pillows.su/)** - 音频文件托管 / 200MB（有账户 500MB）/ 永久
 * [Buzzheavier](https://buzzheavier.com/), [2](https://fuckingfast.net/), [3](https://bzzhr.to/) - 无限制 / 15 天过期 / +1 小时每次 DDL / **使用 uBlock** / [文件过期](https://buzzheavier.com/help) / [Discord](https://discord.gg/ttQjgC28WP) / [警告](https://github.com/fmhy/edit/blob/main/docs/.vitepress/notes/buzzheavier-warning.md)

@@ -344,6 +344,7 @@
 * ⭐ **[Bypass All Shortlinks Debloated](https://codeberg.org/gongchandang49/bypass-all-shortlinks-debloated)** - 绕过链接缩短器
 * ⭐ **[Evade](https://skipped.lol/evade/evade.user.js)** - 广告链接绕过器 / [网站](https://skipped.lol/)
 * ⭐ **[Bypass.vip](https://bypass.vip/)** - 广告链接绕过器 / [用户脚本](https://github.com/bypass-vip/userscript/raw/refs/heads/main/bypass-vip.user.js) / [Discord](https://bypass.vip/discord)
+* ⭐ **[⁠Bypass.lc](https://bypass.lc/)** - 广告链接绕过器
 * [RIP Linkvertise](https://rip.linkvertise.lol/) - 广告链接绕过器 / [用户脚本](https://trw.lat/install/userscript/u.user.js?v=3.0)
 * [⁠BypassKit](https://bypasskit.co/) - 广告链接绕过器
 * [TimerHooker](https://greasyfork.org/en/scripts/372673) - 跳过文件托管网站上的计时器

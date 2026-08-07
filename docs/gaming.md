@@ -19,6 +19,7 @@
 * ⭐ **[AstralGames](https://astralgames.net/)** - 下载 / 成就 / 预安装 / [Subreddit](https://www.reddit.com/r/AstralGames/) / [Discord](https://discord.gg/38bRNmKB4v)
 * ⭐ **[UnionCrax](https://union-crax.xyz/)** - 下载 / 种子 / 预安装 / [启动器](https://union-crax.xyz/direct) / [镜像](https://rentry.co/ucxyz)
 * ⭐ **[Online Fix](https://online-fix.me/)** - 下载 / 种子 / 多人游戏 / 密码: `online-fix.me` / 使用[翻译工具](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/text-tools/#wiki_.25B7_translators) / [Telegram](https://t.me/onlinefix) / [Discord](https://discord.gg/yExgFYncMD)
+* ⭐ **[ZeiGames](https://zeigames.com/)** - 下载 / 预安装 / 多人游戏 / 使用广告拦截 / [Discord](https://discord.gg/6KWStFYSTj)
 * ⭐ **[GameBounty](https://gamebounty.world/)** - 下载 / 预安装 / 成就 / [Discord](https://discord.gg/dmjUJ4xCEV)
 * ⭐ **[SteamUnderground](https://steamunderground.net/)** - 下载 / 预安装 / [Discord](https://discord.gg/hxdv7eJ5Yt)
 * ⭐ **[Ova Games](https://www.ovagames.com/)** - 下载 / 密码: `www.ovagames.com` / [需要重定向绕过](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/internet-tools#wiki_.25B7_redirect_bypass)
@@ -26,7 +27,6 @@
 * ⭐ **[⁠HizSearch](https://hizsearch.pages.dev/)** / [Steam 按钮](https://github.com/hiz0147/HizSteamButton), **[Virgil Game Search](https://virgil.samidy.com/Games/)**, [2](https://virgil-search.pages.dev/Games/) / [GitHub](https://github.com/SamidyFR/Virgil), [Game Download CSE](https://cse.google.com/cse?cx=006516753008110874046:cbjowp5sdqg), [Game Torrent CSE](https://cse.google.com/cse?cx=006516753008110874046:pobnsujblyx) 或 [r/PiratedGames CSE](https://cse.google.com/cse?cx=20c2a3e5f702049aa) - 多站点搜索引擎
 * [g4u](https://g4u.to/) - 下载 / 密码: `404`
 * [scene cat](https://rentry.co/FMHYB64#scene-cat) - 下载 / [Discord](https://discord.gg/wXdNEhf73x)
-* [Rexa Games](https://rexagames.com/) - 下载 / 预安装 / 多人游戏 / 使用广告拦截 / [Discord](https://discord.gg/6KWStFYSTj)
 * [GLoad](https://gload.to/) - 下载 / 使用[翻译工具](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/text-tools/#wiki_.25B7_translators)
 * [appnetica](https://appnetica.com/) - 种子 / 预安装 / 使用[翻译工具](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/text-tools/#wiki_.25B7_translators) / [Telegram](https://t.me/appnetica_info)
 * [GOG Games](https://gog-games.to/) - 下载 / 种子 / 仅 GOG 游戏 / [.onion](http://goggamespyi7b6ybpnpnlwhb4md6owgbijfsuj6z5hesqt3yfyz42rad.onion/)
@@ -135,6 +135,7 @@
 
 * ⭐ **[AbandonwareGames](https://abandonwaregames.net/)** - 废弃软件
 * ⭐ **[Retro eXo](https://www.retro-exo.com/)** - 废弃软件 / 怀旧 PC 游戏 / 种子
+* ⭐ **[LoLROMs](https://rentry.co/FMHYB64#lolroms)** - 主机游戏 ROM
 * ⭐ **[Zombs-Lair](https://www.zombs-lair.com/)** - 废弃软件 / [Discord](https://discord.com/invite/JdyPtRv)
 * ⭐ **[VETUSWARE](https://vetusware.com/category/Games/)** - 废弃软件
 * ⭐ **[CollectionChamber](https://collectionchamber.blogspot.com/)** - 废弃软件
@@ -531,6 +532,7 @@
 * ⭐ **[Mod Organizer 2](https://www.nexusmods.com/skyrimspecialedition/mods/6194)** - 热门模组管理器 / [GitHub](https://github.com/ModOrganizer2/modorganizer)
 * ⭐ **[Nexus Mods](https://www.nexusmods.com/)** - 热门模组网站 / 需使用 Mod Organizer 或 Vortex
 * ⭐ **[⁠R2ModMan](https://thunderstore.io/)** - 风险降雨 2 风格模组管理器 / [GitHub](https://github.com/ebkr/r2modman)
+* ⭐ **[Thunderstore](https://thunderstore.io/)** - Unity 游戏模组 / 模组管理器
 * ⭐ **[SMAPI](https://smapi.io/)** - 星露谷物语模组加载器
 * ⭐ **[MelonLoader](https://melonwiki.xyz/)** - 通用 Uniity 游戏模组加载器 / [GitHub](https://github.com/LavaGang/MelonLoader)
 * [Nexus Mods Alternatives](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/storage#wiki_nexus_mods_alternatives) - 模组网站替代品

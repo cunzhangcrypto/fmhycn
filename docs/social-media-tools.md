@@ -17,8 +17,6 @@
 * [Pinless](https://pinterest.bunk.im/), [2](https://pinterest.fsky.io/) / [实例](https://instances.bunk.im/) / [.onion](http://pinvnrvjzyxdglrfcf75bhqyftmr3c4gvt6lwhe6khwv2zy2yo4htlqd.onion/) / [GitHub](https://github.com/bunk-im/pinless) 或 [Binternet](https://github.com/Ahwxorg/Binternet) - Pinterest 前端/查看器
 * [⁠Pinterest Power Menu](https://github.com/Angel2mp3/Pinterest-Power-Menu) - Pinterest 增强脚本
 * [⁠StoryLooker](https://storylooker.com/) 或 [Snoopchat](https://snoopchat.co/) - Snapchat 前端/查看器
-* [Urlebird](https://urlebird.com/) - TikTok 前端/查看器
-* [TikTok Tools](https://omar-thing.site/) - TikTok 搜索、故事查看器、转发查看器和 URL 追踪器 / [Telegram](https://t.me/tiktokinfosite)
 * [Farscroll](https://farscroll.vercel.app/) - 查找随机/冷门 TikTok 视频
 * [⁠grapper](https://grapper.gab.net.eu.org/) - Vine 视频存档 / 需要用户名
 * [Social-Searcher](https://www.social-searcher.com/) 或 [WeVerify](https://cse.google.com/cse?cx=006976128084956795641:ad1xj14zfap) - 社交媒体搜索引擎
@@ -29,6 +27,19 @@
 * [Schedul](https://www.schedulthreads.com) - Threads 内容发布与排程
 * [PixelHunter](https://pixelhunter.io/) 或 [⁠Dopmatico](https://dropmatico.com/app) - 社交媒体图片尺寸调整器
 * [CleanSnap](https://www.cleansnap.co/) - 自定义社交媒体截图
+
+***
+
+# ► TikTok 工具
+
+* [Urlebird](https://urlebird.com/) - TikTok 前端 / 查看器
+* [TikTok Tools](https://omar-thing.site/) - 搜索、故事查看器、转发查看器和 URL 追踪器 / [Telegram](https://t.me/tiktokinfosite)
+* [TikTok CSE](https://cse.google.com/cse?cx=c42f6b58703f83683) - TikTok 搜索
+* [SSSTik](https://ssstik.io/), [myfaveTT](https://myfavett.com/) 或 [tiktok-to-ytdlp](https://github.com/Dinoosauro/tiktok-to-ytdlp) - TikTok 下载器
+* [⁠TikTrack](https://einzzcookie.org/) - TikTok 洞察工具 / [Telegram](https://t.me/tiktracksite)
+* [⁠TikTok Video Seeking](https://greasyfork.org/scripts/585042) - 为 TikTok 启用方向键
+* [⁠TikFinity](https://tikfinity.zerody.one/) - TikTok 直播工具包 / [Discord](https://discord.gg/uthtmVdpy8)
+* [TikTok Chat Reader](https://tiktok-chat-reader.zerody.one/) - 实时 TikTok 聊天阅读器
 
 ***
 
